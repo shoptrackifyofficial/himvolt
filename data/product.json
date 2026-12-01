@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "syncedAt": "2026-11-19T04:10:35.750Z",
+  "syncedAt": "2026-12-01T06:07:09.471Z",
   "shop": {
     "domain": "trackify-com.myshopify.com",
     "name": "Trackify",
@@ -37,7 +37,7 @@
           "price": 34.98,
           "compareAtPrice": 69.96,
           "availableForSale": true,
-          "stockQuantity": 8063,
+          "stockQuantity": 8062,
           "image": "https://cdn.shopify.com/s/files/1/0721/8869/0659/files/himvolt_image_2.webp?v=1788346748",
           "shopifyTitle": "2PC",
           "subtitle": "Tile-Cut / 2PC",
@@ -1960,7 +1960,7 @@
           "price": 79.99,
           "compareAtPrice": null,
           "availableForSale": true,
-          "stockQuantity": 16844,
+          "stockQuantity": 16841,
           "image": "https://cdn.shopify.com/s/files/1/0721/8869/0659/files/A7a24459e271944548d31d63ea21a02244.webp?v=1791978239",
           "shopifyTitle": "Gray",
           "subtitle": "Gray",
@@ -2191,7 +2191,7 @@
         "20 resistance levels"
       ],
       "availableCountries": [],
-      "saleEndsAt": "2026-11-30T05:00:00.000Z",
+      "saleEndsAt": "2026-12-05T05:00:00.000Z",
       "ratingCount": null,
       "ratingAverage": null,
       "customersCount": 219227,

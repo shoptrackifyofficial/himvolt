@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "syncedAt": "2026-12-01T17:06:50.627Z",
+  "syncedAt": "2026-12-01T17:21:10.245Z",
   "shop": {
     "domain": "trackify-com.myshopify.com",
     "name": "Trackify",
@@ -1947,8 +1947,8 @@
     {
       "id": "gid://shopify/Product/15421091315939",
       "handle": "hydraulic-arm-trainer",
-      "title": "HimVolt Adjustable Hydraulic Upper Body Trainer with Rep Counter",
-      "price": 59.99,
+      "title": "HimVolt Twister Pro: Adjustable ⁠⁠⁠Hydraulic Upper Body Trainer wit⁠h LED Rep Coun⁠ter.⁠⁠⁠⁠",
+      "price": 69.99,
       "compareAtPrice": null,
       "currencyCode": "USD",
       "availableForSale": true,
@@ -1957,7 +1957,7 @@
           "id": "gid://shopify/ProductVariant/67685377835235",
           "title": "Gray",
           "sku": "14:-1;200007763:201336106",
-          "price": 59.99,
+          "price": 69.99,
           "compareAtPrice": null,
           "availableForSale": true,
           "stockQuantity": 16841,

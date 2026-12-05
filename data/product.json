@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "syncedAt": "2026-12-01T17:21:10.245Z",
+  "syncedAt": "2026-12-05T12:09:44.961Z",
   "shop": {
     "domain": "trackify-com.myshopify.com",
     "name": "Trackify",
@@ -1033,7 +1033,7 @@
           "price": 42.14,
           "compareAtPrice": null,
           "availableForSale": true,
-          "stockQuantity": 47229,
+          "stockQuantity": 47228,
           "image": "https://cdn.shopify.com/s/files/1/0721/8869/0659/files/e3368477-3791-431c-99ac-c15d8ad141b3.jpg?v=1787500281",
           "shopifyTitle": "Black",
           "subtitle": "Black",
@@ -1960,7 +1960,7 @@
           "price": 69.99,
           "compareAtPrice": null,
           "availableForSale": true,
-          "stockQuantity": 16841,
+          "stockQuantity": 16838,
           "image": "https://cdn.shopify.com/s/files/1/0721/8869/0659/files/A7a24459e271944548d31d63ea21a02244.webp?v=1791978239",
           "shopifyTitle": "Gray",
           "subtitle": "Gray",
@@ -2191,7 +2191,7 @@
         "20 resistance levels"
       ],
       "availableCountries": [],
-      "saleEndsAt": "2026-12-05T05:00:00.000Z",
+      "saleEndsAt": "2026-12-07T05:00:00.000Z",
       "ratingCount": null,
       "ratingAverage": null,
       "customersCount": 783227,
